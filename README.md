@@ -1,9 +1,8 @@
-<p align="center">
-  <a href="https://github.com/shine-fly07">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:A21517&height=200&section=header&text=Saanvi%20Gupta&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=CSE%20Undergrad%20%7C%20Full-Stack%20%26%20Open-Source%20Builder&descSize=22&descAlignY=60" width="100%" alt="Saanvi Gupta, CSE Undergrad and Builder" />
-  </a>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=800&height=55&lines=%3E+building+full-stack+web+%26+AI+products.;%3E+open+source+contributions.;%3E+turning+hackathon+ideas+into+shipping+code." width="100%" alt="Typing lines" />
-</p>
+<div align="center">
+  <h1>Saanvi Gupta</h1>
+  <p><b>CSE Undergrad · Full-Stack & Open-Source Builder</b></p>
+  <p><code>building full-stack web & AI products</code> · <code>prepping for GSoC 2027</code></p>
+</div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saanvi-gupta-423b703a5"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
