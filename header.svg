@@ -1,0 +1,23 @@
+<svg width="854" height="260" viewBox="0 0 854 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0A0A" />
+      <stop offset="100%" stop-color="#A21517" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="854" height="200" rx="16" fill="url(#bannerGrad)" />
+  <text x="427" y="96" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" text-anchor="middle" letter-spacing="-1">
+    Saanvi Gupta
+  </text>
+  <text x="427" y="142" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle" opacity="0.92">
+    CSE Undergrad · Full-Stack &amp; AI Builder
+  </text>
+
+  
+  <rect y="208" width="854" height="48" rx="10" fill="#0A0A0A" stroke="#262626" stroke-width="1" />
+  <text x="427" y="238" fill="#E5EE4E" font-family="&#39;Fira Code&#39;, &#39;Courier New&#39;, monospace" font-size="18" font-weight="600" text-anchor="middle">
+    &gt; building full-stack web &amp; AI products · turning ideas into shipping code
+  </text>
+</svg>
