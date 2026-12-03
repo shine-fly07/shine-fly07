@@ -20,7 +20,7 @@
 me = {
     "does":     "builds full-stack web apps, interactive UIs, and AI-integrated prototypes",
     "based":    "Bengaluru, India",
-    "focus":    "open-source contributions (GSoC 2027) & civic/community tech",
+    "focus":    "open-source contributions & civic/community tech",
     "degree":   "B.E. in Computer Science & Engineering, DSCE Bengaluru",
     "learning": "Data Structures in C, Java OOP/JDBC, React, and PostgreSQL",
     "speaks":   ["English", "Hindi"],
