@@ -1,8 +1,8 @@
-<div align="center">
-  <h1>Saanvi Gupta</h1>
-  <p><b>CSE Undergrad · Full-Stack & Open-Source Builder</b></p>
-  <p><code>building full-stack web & AI products</code> · <code>prepping for GSoC 2027</code></p>
-</div>
+<p align="center">
+  <a href="https://github.com/shine-fly07">
+    <img src="./header.svg" width="100%" alt="Saanvi Gupta, CSE Undergrad and Builder" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saanvi-gupta-423b703a5"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
