@@ -57,7 +57,7 @@ React · AI APIs · Data Structures · Java OOP
 
 ### <h2>🎨 Beyond Coding </h2>
 
-**Team Leader — Collegiate Ideathon & Hackathons**  
+**Team Leader - Collegiate Ideathon & Hackathons**  
 Led a student team through rapid prototyping, pitch deck delivery, and panel Q&A across 8-hour buildathons and campus ideathons in Bengaluru. Learned how to scope features under tight deadlines, coordinate team workflows smoothly, and communicate technical decisions clearly.
 
 <h2>🎯 What I'm Working Towards </h2>
