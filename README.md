@@ -1,41 +1,23 @@
-<svg width="854" height="260" viewBox="0 0 854 260" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C5D0E8" />
-      <stop offset="50%" stop-color="#A9B7D6" />
-      <stop offset="100%" stop-color="#8795BC" />
-    </linearGradient>
-    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#232A44" />
-      <stop offset="100%" stop-color="#3A4468" />
-    </linearGradient>
-    <clipPath id="bannerClip">
-      <rect width="854" height="200" rx="16" />
-    </clipPath>
-  </defs>
+<p align="center">
+  <a href="https://github.com/shine-fly07">
+    <img src="./header.svg" width="100%" alt="Saanvi Gupta, CSE Undergrad and Builder" />
+  </a>
+</p>
 
-  <rect width="854" height="200" rx="16" fill="url(#bannerGrad)" />
+<p align="center">
+  Turning caffeine, Python, and PostgreSQL into working web apps.
+</p>
 
-  <g clip-path="url(#bannerClip)">
-    <circle cx="70" cy="30" r="90" fill="#F6EFE3" opacity="0.22" />
-    <circle cx="800" cy="190" r="110" fill="#F6EFE3" opacity="0.20" />
-    <circle cx="690" cy="30" r="30" fill="#F6EFE3" opacity="0.25" />
-  </g>
+<p align="center">
+  <a href="https://www.linkedin.com/in/saanvi-gupta-423b703a5"><img src="https://img.shields.io/badge/LinkedIn-5C6B8F?style=for-the-badge&logo=linkedin&logoColor=F6EFE3" alt="LinkedIn" /></a>
+  <a href="https://github.com/shine-fly07"><img src="https://img.shields.io/badge/GitHub-5C6B8F?style=for-the-badge&logo=github&logoColor=F6EFE3" alt="GitHub" /></a>
+  <a href="mailto:guptasaanvi490@gmail.com"><img src="https://img.shields.io/badge/Email-5C6B8F?style=for-the-badge&logo=gmail&logoColor=F6EFE3" alt="Email" /></a>
+</p>
 
-  <rect x="377" y="158" width="100" height="4" rx="2" fill="#F2A33A" />
-
-  <text x="427" y="96" fill="#232A44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" text-anchor="middle" letter-spacing="-1">
-    Saanvi Gupta
-  </text>
-  <text x="427" y="138" fill="#3A4468" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="middle">
-    CSE Undergrad · Full-Stack &amp; AI Builder
-  </text>
-
-  <rect y="208" width="854" height="48" rx="10" fill="url(#barGrad)" />
-  <text x="427" y="238" fill="#F6EFE3" font-family="'Fira Code', 'Courier New', monospace" font-size="18" font-weight="600" text-anchor="middle">
-    <tspan fill="#F2A33A">&gt;</tspan> turning hackathon ideas into shipping code. <tspan fill="#F2A33A">_</tspan>
-  </text>
-</svg>
+<p align="center">
+  <img src="https://img.shields.io/badge/Bengaluru-Hackathon_Builder-F2A33A?style=for-the-badge&labelColor=232A44&color=F2A33A" alt="Hackathon Builder" />
+  <img src="https://img.shields.io/badge/2nd_Year-BE_CSE_@_DSCE-F2A33A?style=for-the-badge&labelColor=232A44&color=F2A33A" alt="Education" />
+</p>
 
 <h2>👩‍💻 About Me </h2>
 <ul>
